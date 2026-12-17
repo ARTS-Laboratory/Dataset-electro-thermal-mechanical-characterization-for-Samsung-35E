@@ -34,7 +34,7 @@
 				<Item Name="Enable OutPut SDS DC Relay State.vi" Type="VI" URL="../Public/Configure/Output/Enable OutPut SDS DC Relay State.vi"/>
 				<Item Name="Query OutpPut Reverse State.vi" Type="VI" URL="../Public/Configure/Output/Query OutpPut Reverse State.vi"/>
 				<Item Name="Configure OutPut SDS Sugre SuPress.vi" Type="VI" URL="../Public/Configure/Output/Configure OutPut SDS Sugre SuPress.vi"/>
-				<Item Name="Enable Source OutPut State.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Configure/Output/Enable Source OutPut State.vi"/>
+				<Item Name="Enable Source OutPut State.vi" Type="VI" URL="../Public/Configure/Output/Enable Source OutPut State.vi"/>
 				<Item Name="Output.mnu" Type="Document" URL="/&lt;instrlib&gt;/IT-M3400/Public/Configure/Output/Output.mnu"/>
 			</Item>
 			<Item Name="Configure Function Mode.vi" Type="VI" URL="../Public/Configure/Configure Function Mode.vi"/>
@@ -98,18 +98,18 @@
 			<Item Name="List.mnu" Type="Document" URL="/&lt;instrlib&gt;/IT-M3400/Public/List/List.mnu"/>
 		</Item>
 		<Item Name="Battery" Type="Folder">
-			<Item Name="Configure Battery Mode.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Mode.vi"/>
-			<Item Name="Configure Battery Charge Voltage.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Charge Voltage.vi"/>
-			<Item Name="Configure Battery Charge Current.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Charge Current.vi"/>
+			<Item Name="Configure Battery Mode.vi" Type="VI" URL="../Public/Battery/Configure Battery Mode.vi"/>
+			<Item Name="Configure Battery Charge Voltage.vi" Type="VI" URL="../Public/Battery/Configure Battery Charge Voltage.vi"/>
+			<Item Name="Configure Battery Charge Current.vi" Type="VI" URL="../Public/Battery/Configure Battery Charge Current.vi"/>
 			<Item Name="Configure Battery DisCharge Voltage.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery DisCharge Voltage.vi"/>
 			<Item Name="Configure Battery DisCharge Current.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery DisCharge Current.vi"/>
-			<Item Name="Configure Battery Stop Voltage.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Stop Voltage.vi"/>
-			<Item Name="Configure Battery Stop Current.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Stop Current.vi"/>
-			<Item Name="Configure Battery Stop Capacity.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Stop Capacity.vi"/>
-			<Item Name="Configure Battery Stop Time.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Stop Time.vi"/>
-			<Item Name="Configure Battery State.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery State.vi"/>
-			<Item Name="Configure Battery Save.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Save.vi"/>
-			<Item Name="Configure Battery Recall.vi" Type="VI" URL="../../../../../Users/localuser/Documents/GitHub/Battery-Testing-Software/Drivers-IT-M3400/Public/Battery/Configure Battery Recall.vi"/>
+			<Item Name="Configure Battery Stop Voltage.vi" Type="VI" URL="../Public/Battery/Configure Battery Stop Voltage.vi"/>
+			<Item Name="Configure Battery Stop Current.vi" Type="VI" URL="../Public/Battery/Configure Battery Stop Current.vi"/>
+			<Item Name="Configure Battery Stop Capacity.vi" Type="VI" URL="../Public/Battery/Configure Battery Stop Capacity.vi"/>
+			<Item Name="Configure Battery Stop Time.vi" Type="VI" URL="../Public/Battery/Configure Battery Stop Time.vi"/>
+			<Item Name="Configure Battery State.vi" Type="VI" URL="../Public/Battery/Configure Battery State.vi"/>
+			<Item Name="Configure Battery Save.vi" Type="VI" URL="../Public/Battery/Configure Battery Save.vi"/>
+			<Item Name="Configure Battery Recall.vi" Type="VI" URL="../Public/Battery/Configure Battery Recall.vi"/>
 			<Item Name="Configure Battery Reset.vi" Type="VI" URL="../Public/Battery/Configure Battery Reset.vi"/>
 			<Item Name="Battery.mnu" Type="Document" URL="/&lt;instrlib&gt;/IT-M3400/Public/Battery/Battery.mnu"/>
 		</Item>
