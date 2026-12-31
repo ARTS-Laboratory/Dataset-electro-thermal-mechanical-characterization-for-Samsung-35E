@@ -1,6 +1,5 @@
 # Dataset electro-thermal-mechanical characterization for Samsung 35E
-
-Dataset of electro-thermal-mechanical characterization for Samsung-35E cells
+Datasets for the Samsung 35E battery for electro-thermal, mechanical, and deformation characterization 
 
 
 ## Licensing and Citation
