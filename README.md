@@ -7,9 +7,9 @@ Datasets for the Samsung 35E battery for electro-thermal, mechanical, and deform
 - **Nominal voltage:** 3.6 V
 - **Maximum continuous discharge current:** 8 A
 - **Cell dimensions:**
-  - **Height:** 65.25 mm
-  - **Diameter:** 18.55 mm
-  - **External surface area:** 43.4 cm²
+  - **Height:** 65 mm
+  - **Diameter:** 18 mm
+  - **External surface area:** 41.8 cm²
 
 ## Licensing and Citation
 
