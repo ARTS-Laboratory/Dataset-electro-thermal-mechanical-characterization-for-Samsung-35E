@@ -1,7 +1,6 @@
 # Dataset electro-thermal-mechanical characterization for Samsung 35E
 Datasets for the Samsung 35E battery for electro-thermal, mechanical, and deformation characterization 
 
-
 ## Key Features of the Samsung 35E Cell
 - **Discharge capacity:** 3,450 mAh
 - **Nominal voltage:** 3.6 V
