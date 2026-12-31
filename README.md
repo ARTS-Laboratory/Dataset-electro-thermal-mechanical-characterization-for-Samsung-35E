@@ -3,7 +3,7 @@ Datasets for the Samsung 35E battery for electro-thermal, mechanical, and deform
 
 
 ## Key Features of the Samsung 35E Cell
-- **Discharge capacity:** 3,450 mAh typical, 3,350 mAh minimum
+- **Discharge capacity:** 3,450 mAh
 - **Nominal voltage:** 3.6 V
 - **Maximum continuous discharge current:** 8 A
 - **Cell dimensions:**
