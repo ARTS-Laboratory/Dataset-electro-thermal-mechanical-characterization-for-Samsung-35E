@@ -2,6 +2,15 @@
 Datasets for the Samsung 35E battery for electro-thermal, mechanical, and deformation characterization 
 
 
+## Key Features of Samsung 35ET cell
+- **Capacity**: 4,00mAh
+- **Nominal Voltage**: 3.6V
+- **Max Continuous Discharge Current**: 35A
+- **Cell dimensions**:
+  - **Height**: 70.30mm
+  - **Diameter**: 21.22mm
+  - **Surface Area**: 14.145cm^2 
+
 ## Licensing and Citation
 
 This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License [cc-by-sa 4.0].
